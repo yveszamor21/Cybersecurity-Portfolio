@@ -4,47 +4,19 @@
 
 > Portfolio inspired by industry best practices. Projects showcase practical skills aligned with CompTIA Security+, ethical hacking, and real-world security operations.
 
-## Professional Statement
+## Professional Profile
 
-Hello! I'm Yves-Claude Zamor, a cybersecurity professional passionate about protecting systems and data through ethical hacking and proactive security measures.
+**B.S. Cybersecurity and Networking — DeVry University, Summa Cum Laude, August 29, 2026.**
 
-**𝑺𝒖𝒎𝒎𝒂𝒓𝒚:**
+Cybersecurity and networking graduate pursuing entry-level SOC analyst, junior security analyst, and IT support opportunities. Hands-on learning includes Linux administration, SSH authentication log investigation, Python alerting, network troubleshooting, and security documentation. Professional background includes airport customer service, USPS operations, and assistant management.
 
-- Pursuing Bachelor of Science in Cybersecurity (GPA 3.89) from DeVry University, graduating March 2026- Skilled in cybersecurity practices, network security, and risk management with focus on ethical hacking and threat mitigation
-- Experience in infrastructure security, cloud computing, and security operations
-- Currently working at USPS while pursuing entry-level cybersecurity analyst roles
-- Strong background in process optimization, technical project management, and Agile methodologies
-- Proven attention to detail through operational compliance and data handling in professional roles
+**Selected work:** [Cyber Labs](https://github.com/yveszamor21/cyber-labs-portfolio) · [Python Vulnerability Scanner](https://github.com/yveszamor21/python-vuln-scanner) · [Malware Detection ML](https://github.com/yveszamor21/MALWARE-DETECTION-ML)
 
-**𝑲𝒆𝒚 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕𝒔:**
+**Education:** Bachelor of Science in Cybersecurity and Networking, DeVry University — Summa Cum Laude, conferred August 29, 2026 (diploma reviewed privately; image not published).
 
-- Developed comprehensive cybersecurity lab environment for hands-on security testing and vulnerability assessment
-- Built Python-based vulnerability scanner to automate CVE detection and system security assessments
-- Conducted penetration testing on DVWA (Damn Vulnerable Web App) exploring OWASP Top 10 vulnerabilities
-- Implemented network security hardening including WPA3 encryption, MAC filtering, and firewall configurations
-- Performed intrusion detection analysis using Wireshark, Snort, and tcpdump for threat identification
-- Configured multifactor authentication and access controls to strengthen system security
-- Created detailed technical documentation for reproducibility and security-focused experimentation
+**Certification status:** CompTIA Security+ preparation in progress; not yet certified.
 
-**𝑲𝒆𝒚 𝑺𝒌𝒊𝒍𝒍𝒔:**
-
-- **Security Tools:** Wireshark, Nmap, Nessus, Snort, Netcat, Kali Linux, VirtualBox
-- **Programming:** Python, Bash scripting, automation development
-- **Networking:** TCP/IP, routing, subnetting, wireless security, firewall management, DNS
-- **Security Practices:** Vulnerability assessment, penetration testing, intrusion detection, encryption, MFA
-- **Frameworks:** NIST Cybersecurity Framework, OWASP Top 10
-- **Operating Systems:** Linux (Ubuntu, Kali), Windows administration
-- **Other:** Technical writing, risk management, project management
-
-**𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕𝒔:**
-
-- Cybersecurity research and ethical hacking
-- Network security and infrastructure protection
-- Security automation with Python
-- Threat intelligence and detection
-- Cloud security
-
-Thank you for visiting my portfolio. I welcome the opportunity to connect!
+---
 
 ## Portfolio
 

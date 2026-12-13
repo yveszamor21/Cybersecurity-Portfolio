@@ -1,6 +1,6 @@
 # Yves-Claude Zamor - Cybersecurity Portfolio
 
-> This portfolio demonstrates hands-on cybersecurity projects covering vulnerability assessment, penetration testing, network security, intrusion detection, Python automation, and security infrastructure implementation.
+> This portfolio demonstrates hands-on cybersecurity projects covering vulnerability assessment, network security, intrusion detection, Python automation, and security infrastructure implementation, with lab exposure to penetration-testing and forensics concepts.
 
 > Portfolio inspired by industry best practices. Projects showcase practical skills aligned with CompTIA Security+, ethical hacking, and real-world security operations.
 
@@ -10,7 +10,7 @@
 
 Cybersecurity and networking graduate pursuing entry-level SOC analyst, junior security analyst, and IT support opportunities. Hands-on learning includes Linux administration, SSH authentication log investigation, Python alerting, network troubleshooting, and security documentation. Professional background includes airport customer service, USPS operations, and assistant management.
 
-**Selected work:** [Cyber Labs](https://github.com/yveszamor21/cyber-labs-portfolio) · [Python Vulnerability Scanner](https://github.com/yveszamor21/python-vuln-scanner) · [Malware Detection ML](https://github.com/yveszamor21/MALWARE-DETECTION-ML)
+**Selected work:** [Cyber Labs](https://github.com/yveszamor21/cyber-labs-portfolio) · [Malware Detection ML](https://github.com/yveszamor21/MALWARE-DETECTION-ML)
 
 **Education:** Bachelor of Science in Cybersecurity and Networking, DeVry University — Summa Cum Laude, conferred August 29, 2026 (diploma reviewed privately; image not published).
 
@@ -22,12 +22,12 @@ Cybersecurity and networking graduate pursuing entry-level SOC analyst, junior s
 
 I have developed a comprehensive cybersecurity portfolio showcasing various security projects completed during my academic journey and self-directed learning. This portfolio demonstrates practical skills in:
 
-- Vulnerability assessment and penetration testing
+- Vulnerability assessment, with lab exposure to penetration-testing concepts
 - Network security hardening and monitoring
 - Intrusion detection and threat analysis
 - Python automation for security tasks
 - Security infrastructure implementation
-- Incident response and forensics
+- Incident response documentation, with lab exposure to forensics concepts
 
 These projects have prepared me for entry-level cybersecurity roles including:
 
@@ -42,14 +42,14 @@ These projects have prepared me for entry-level cybersecurity roles including:
 
 | Projects | Skills/Knowledge Gained |
 |----------|------------------------|
-| [1 - Vulnerability Assessment](#) | `Python Development`, `CVE Database`, `Automated Scanning`, `Vulnerability Detection`, `Risk Assessment`, `Security Testing` |
-| [2 - Penetration Testing](#) | `OWASP Top 10`, `Web Application Security`, `DVWA`, `SQL Injection`, `XSS`, `Exploitation Techniques` |
-| [3 - Network Security](#) | `Router Security`, `WPA3 Encryption`, `MAC Filtering`, `Firewall Configuration`, `Network Hardening`, `Subnetting` |
-| [4 - Intrusion Detection & Analysis](#) | `Wireshark`, `Snort IDS`, `Packet Analysis`, `Network Traffic Monitoring`, `Threat Detection` |
-| [5 - Security Infrastructure](#) | `Nmap Scanning`, `Nessus`, `Encryption Implementation`, `Access Controls`, `MFA`, `iptables` |
-| [6 - Security Lab Environment](#) | `VirtualBox`, `Kali Linux Setup`, `Lab Architecture`, `Virtual Networking` |
-| [7 - Malware Detection](#) | `Machine Learning`, `GitHub Security`, `Malware Analysis`, `Python Development` |
-| [8 - Cybersecurity Platform](#) | `IAM Implementation`, `Threat Detection`, `React`, `Docker`, `Kubernetes` |
+| 1 - Vulnerability Assessment | `Python Development`, `CVE Database`, `Automated Scanning`, `Vulnerability Detection`, `Risk Assessment`, `Security Testing` |
+| 2 - Penetration Testing | `OWASP Top 10`, `Web Application Security`, `DVWA`, `SQL Injection`, `XSS`, `Exploitation Techniques` |
+| 3 - Network Security | `Router Security`, `WPA3 Encryption`, `MAC Filtering`, `Firewall Configuration`, `Network Hardening`, `Subnetting` |
+| 4 - Intrusion Detection & Analysis | `Wireshark`, `Snort IDS`, `Packet Analysis`, `Network Traffic Monitoring`, `Threat Detection` |
+| 5 - Security Infrastructure | `Nmap Scanning`, `Nessus`, `Encryption Implementation`, `Access Controls`, `MFA`, `iptables` |
+| 6 - Security Lab Environment | `VirtualBox`, `Kali Linux Setup`, `Lab Architecture`, `Virtual Networking` |
+| 7 - Malware Detection | `Machine Learning`, `GitHub Security`, `Malware Analysis`, `Python Development` |
+| 8 - Cybersecurity Platform | `IAM Implementation`, `Threat Detection`, `React`, `Docker`, `Kubernetes` |
 
 ### Tools
 
@@ -81,7 +81,6 @@ Technical tools and platforms I use regularly:
 Explore my detailed project repositories:
 
 #### Core Security Projects:
-- **[Python Vulnerability Scanner](https://github.com/yveszamor21/python-vuln-scanner)** - Automated CVE detection tool
 - **[Malware Detection ML](https://github.com/yveszamor21/MALWARE-DETECTION-ML)** - Machine learning-based malware detection
 - **[Cyber Labs Portfolio](https://github.com/yveszamor21/cyber-labs-portfolio)** - Comprehensive lab documentation
 - **[Cybertech Platform](https://github.com/yveszamor21/cybertech-platform)** - Modern cybersecurity SaaS platform
